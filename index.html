@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Notch Western Outfit | The Boutique Window</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="curtain" aria-hidden="true">
+    <div></div><div></div>
+    <span>Top Notch</span>
+  </div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header>
+    <a class="logo" href="#home">Top <em>Notch</em></a>
+    <nav>
+      <a href="#runway">Runway</a>
+      <a href="#stylist">Stylist</a>
+      <a href="#fabric">Fabrics</a>
+      <a href="#shop">Online</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="copy">
+        <p class="kicker">The Hubli Edit · Western &amp; Fusion</p>
+        <h1 id="title">Dress like the <em>cover story.</em></h1>
+        <p>Party dresses, co-ord sets, baggy jeans and short kurtis from Kusbadgalli, Hubli.</p>
+        <a class="btn" href="https://www.instagram.com/top_notch._/" target="_blank" rel="noopener">DM @top_notch._</a>
+      </div>
+
+      <div class="window">
+        <svg viewBox="0 0 200 400" role="img" aria-label="Mannequin changing outfits">
+          <g class="form">
+            <circle cx="100" cy="42" r="21"/>
+            <rect x="92" y="60" width="16" height="28"/>
+            <rect x="97" y="150" width="6" height="225"/>
+            <ellipse cx="100" cy="378" rx="45" ry="9"/>
+          </g>
+          <g class="outfit on">
+            <path class="rose" d="M70 85Q100 108 130 85L121 160 154 300Q100 322 46 300L79 160Z"/>
+          </g>
+          <g class="outfit">
+            <path class="mocha" d="M68 85Q100 104 132 85L123 148H77Z"/>
+            <path class="mocha" d="M77 158H123L142 335H108L100 215 92 335H58Z"/>
+          </g>
+          <g class="outfit">
+            <path class="rose" d="M68 85H132L146 132 128 138 123 118V155H77V118L72 138 54 132Z"/>
+            <path class="dark" d="M76 160H124L140 335H106L100 215 94 335H60Z"/>
+          </g>
+          <g class="outfit">
+            <path class="dark" d="M80 235H96V335H80ZM104 235H120V335H104Z"/>
+            <path class="mocha" d="M70 85Q100 104 130 85L150 150 133 156 122 120 136 245H64L78 120 67 156 50 150Z"/>
+          </g>
+        </svg>
+        <p class="caption" id="caption">The Party Dress</p>
+      </div>
+    </section>
+
+    <section class="runway" id="runway">
+      <div class="sticky">
+        <h2>The Runway</h2>
+        <p class="hint">Scroll to walk the ramp · tap a card to flip it</p>
+        <div class="track" id="track"></div>
+      </div>
+    </section>
+
+    <section class="stylist" id="stylist">
+      <h2 class="reveal">Your 3-tap stylist</h2>
+      <div class="quiz reveal">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <h3 id="question"></h3>
+        <div class="options" id="options" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="fabric" id="fabric">
+      <h2 class="reveal">Denim or Satin?</h2>
+      <div class="panels reveal">
+        <button class="panel denim active">
+          <strong>Denim</strong>
+          <span>Baggy and vintage jeans for college and everyday wear. Wash inside out.</span>
+        </button>
+        <button class="panel satin">
+          <strong>Satin</strong>
+          <span>Soft shine for parties and wedding functions. Gentle wash, low iron.</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="shop" id="shop">
+      <h2 class="reveal">Local or Online?</h2>
+      <div class="toggle reveal">
+        <button class="active" data-tab="local">In Hubli</button>
+        <button data-tab="online">Ordering online</button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="note">Online listings are from other sellers, not Top Notch. Check current prices.</p>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="tag reveal">
+        <div class="hole"></div>
+        <p class="kicker" id="status"></p>
+        <h2>Come try it on</h2>
+        <p>Maratha Galli, Durgad Bail, New Hubli, Hubballi, Kusbadgalli, Hubli-580028, Karnataka.</p>
+        <p><b>11:00 AM – 9:00 PM</b><br><small>as per Justdial listing</small></p>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Top+Notch+Western+Outfit+Durgad+Bail+Hubli">Get directions</a>
+        <a class="link" target="_blank" rel="noopener" href="https://www.google.com/search?q=Top+Notch+Western+Outfit+Hubli+Justdial">Find on Justdial</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Top Notch Western Outfit · Hubli · @top_notch._</footer>
+  <script src="script.js"></script>
+</body>
+</html>
